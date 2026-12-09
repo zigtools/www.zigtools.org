@@ -1,0 +1,16 @@
+<extend template="base.shtml">
+<head id="head">
+</head>
+<div id="content">
+	<h1 class="title" :text="$page.title"></h1>
+	<div :html="$page.content()"></div>
+	<div>
+		<h2>Agendas</h2>
+		<p>This section is also available as an <a href="$page.alternative('rss').link()">RSS feed</a>.</p>
+		<ul :loop="$page.subpages()">
+			<li>
+				<a class="title" href="$loop.it.link()" :text="$loop.it.title"></a>
+			</li>
+		</ul>
+	</div>
+</div>

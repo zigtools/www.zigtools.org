@@ -1,11 +1,16 @@
 ---
 .title = "Meetings",
 .date = .date("2026-11-07T00:00:00"),
-.layout = "page.shtml",
+.layout = "meetings.shtml",
+.alternatives = [{
+    "name": "rss",
+    "layout": "blog.xml",
+    "output": "index.xml",
+}],
 ---
 
-Monthly meetings are held in the [Discord server](https://discord.gg/5m5U3qpUhk). The last meeting was held on the 7th of November 2026.
+We're hosting a monthly meeting for anyone interested in contributing or learning more about our projects. The meetings are held in the [Discord server](https://discord.gg/5m5U3qpUhk).
 
-# Agendas
+If you have an agenda item to discuss during the the next meeting, feel free to reach out to `Techatrix` on Discord.
 
-- [7th November 2026](/meetings/2026-11-07/)
+Anything that unblocks contributors is welcome. You could propose or discuss features and issues. Share what you'd like to work on or present you're progress and get feedback. The topic doesn't have to be limited to ZLS. Other Zigtools projects like [lsp-kit](https://github.com/zigtools/lsp-kit) or [playground](https://github.com/zigtools/playground) are also welcome as well as related tooling like editor extensions.
