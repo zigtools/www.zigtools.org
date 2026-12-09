@@ -3,6 +3,7 @@
 .date = .date("2025-11-30T01:31:06"),
 .authors = ["Auguste Rame, Techatrix"],
 .layout = "post.shtml",
+.description = "The Zigtools Playground has been plagiarizing by a third-party with no attribution",
 .draft = false,
 ---
 
