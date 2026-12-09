@@ -2,6 +2,7 @@
 .title = "November 7, 2026",
 .date = .date("2026-11-07T00:00:00"),
 .layout = "page.shtml",
+.aliases = ["/meetings/07-11-2026/index.html"],
 ---
 
 # Agenda
